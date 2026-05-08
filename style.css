@@ -1,0 +1,315 @@
+*
+{
+    margin: 0;
+}
+.divgapo
+{
+    display: flex; 
+    gap: 20px;
+}
+header
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+}
+.btn
+{
+    background-color: #FF7715; 
+    padding: 10px;
+    color: white;
+}
+.iconbtn
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.section1
+{
+    background-color: #222222;
+}
+.gapo2
+{
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    color: white;
+}
+.karobka1
+{
+    width: 30%;
+    display: flex;
+    gap: 200px;
+    margin-top: 30px;
+    border: 1px solid grey;
+    padding: 10px;
+}
+.karobka
+{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.div45
+{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.gapuraqam
+{
+    display: flex;
+    justify-content: space-evenly;
+}
+.btn3
+{
+    background-color: #FF7715; 
+    padding: 10px;
+    border-radius: 10px; 
+    color: white;
+}
+.h1pho
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    gap: 20px;
+}
+.gapokatisurato
+{
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.faqgap
+{
+    margin-top: 40px;
+    background-color: #373737;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+.ikonki
+{
+    margin-top: 30px;
+    width: 100%;
+}
+.input
+{
+    display: flex;
+    align-items: center;
+}
+.divminikatalog
+{
+
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+/* контейнер */
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* карточка */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* расм */
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+}
+
+/* матн */
+.title {
+    font-size: 14px;
+    margin: 10px 0 5px;
+}
+
+.code {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+/* кнопка */
+.btn {
+    background: orange;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    display: block;
+    text-decoration: none;
+}
+.btn4
+{
+    width: 25%;
+    background-color: #FF7715;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.divknopka
+{
+    background-color: #222222;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+/* планшет */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* телефон (~510px) */
+@media (max-width: 510px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width:510px) {
+    .divgapo
+    {
+        display: none;
+    }
+    .btn
+    {
+        display: none;
+    }
+   
+    .karobka1
+    {
+        display: flex;
+        display: block;
+        width: 90%;
+    }
+    .gapuraqam
+    {
+        display: flex;
+        flex-direction: column;
+        margin: auto;
+        margin-top: 30px;
+    }
+    .btn3
+    {
+        display: none;
+    }
+    .h1pho
+    {
+        width: 90%;
+    }
+    .suratikalon
+    {
+        width: 100%;
+    }
+    .du
+    {
+        width: 55%;
+    }
+    .dusurata
+    {
+        display: flex;
+        width: 90%;
+    }
+    .dets
+    {
+        display: none;
+    }
+    .divkhonacha
+{
+    
+    width: 15%;
+    border: 1px solid grey;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+
+}
+}
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* footer */
+.footer {
+    background: #111;
+    color: #ccc;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+.footer-top {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* LOGO HERE */
+/* <img src="logo.png" alt="logo"> */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+}
+
+.footer h3 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* icons */
+.social {
+    margin-top: 10px;
+}
+
+.social span {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* планшет */
+@media (max-width: 900px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* телефон */
+@media (max-width: 510px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+section
+{
+    margin-top: 50px;
+}
